@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="Open source">
+<style>.m{display:none}@media(max-width:560px){.d{display:none}.m{display:inline}}.d,.m{display:inline}
+@media(prefers-reduced-motion:no-preference){
+.tw{animation:tw 5s ease-in-out infinite}
+.pulse{animation:pulse 4.5s ease-in-out infinite}
+.mer{animation:mer var(--t) cubic-bezier(.3642,0,.6358,1) infinite alternate}
+.ox{animation:ox var(--t) cubic-bezier(.3642,0,.6358,1) infinite alternate}
+.oy{animation:oy var(--t) cubic-bezier(.3642,0,.6358,1) infinite alternate}
+.spin{animation:spin var(--t) linear infinite}
+.rev{animation:spin var(--t) linear infinite reverse}
+.run{animation:run var(--t) linear infinite}
+.draw{animation:draw 2.4s cubic-bezier(.3,.7,.2,1) backwards}
+.rise{animation:rise 1s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes tw{50%{opacity:.15}}
+@keyframes pulse{50%{opacity:.5}}
+@keyframes mer{from{transform:scaleX(1)}to{transform:scaleX(-1)}}
+@keyframes ox{from{transform:translateX(var(--r))}to{transform:translateX(calc(var(--r)*-1))}}
+@keyframes oy{from{transform:translateY(var(--r))}to{transform:translateY(calc(var(--r)*-1))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#e8eff9"/></linearGradient>
+<radialGradient id="hb" cx="0.8" cy="0.3" r=".62"><stop stop-color="#8cc4ee" stop-opacity="0.4"/><stop offset="1" stop-color="#8cc4ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="hv" cx="0.1" cy="1" r=".6"><stop stop-color="#c5b1f7" stop-opacity="0.34"/><stop offset="1" stop-color="#c5b1f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow"><stop stop-color="#4cc3dc" stop-opacity=".75"/><stop offset=".4" stop-color="#4cc3dc" stop-opacity=".24"/><stop offset="1" stop-color="#4cc3dc" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm"><stop stop-color="#b4570c" stop-opacity=".8"/><stop offset=".4" stop-color="#b4570c" stop-opacity=".22"/><stop offset="1" stop-color="#b4570c" stop-opacity="0"/></radialGradient>
+<linearGradient id="name" x1="0" x2="1"><stop offset=".25" stop-color="#0c1a33"/><stop offset="1" stop-color="#087990"/></linearGradient>
+<clipPath id="clip"><path d="M0 0H150A0 0 0 0 1 150 0V44A0 0 0 0 1 150 44H0A0 0 0 0 1 0 44V0A0 0 0 0 1 0 0Z"/></clipPath><linearGradient id="cta" x2="0" y2="1"><stop stop-color="#0a8ba4"/><stop offset="1" stop-color="#087085"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)"><rect x="1" y="1" width="148" height="42" rx="21" fill="#ffffff" stroke="#3d5f8f" stroke-opacity="0.45"/><rect x="1" y="1" width="148" height="42" rx="21" fill="none" stroke="#087990" stroke-opacity="0.9" stroke-width="1.5" pathLength="100" stroke-dasharray="12 88" class="run" style="--t:7s"/><path d="m33.58 27.18q-1.64 0-2.61-.92q-.98-.91-.98-2.62l0-2.1q0-1.71 .98-2.62q.97-.92 2.61-.92q1.65 0 2.62 .92q.97 .91 .97 2.62l0 2.1q0 1.71-.97 2.62q-.97 .92-2.62 .92zm0-1.36q.98 0 1.53-.58q.55-.57 .55-1.55l0-2.2q0-.98-.55-1.55q-.55-.58-1.53-.58q-.97 0-1.52 .58q-.54 .57-.54 1.55l0 2.2q0 .98 .54 1.55q.55 .58 1.52 .58zm5.04 3.7l0-8.74l1.43 0l0 .81l.21 0q.22-.39 .69-.69q.47-.3 1.35-.3q.76 0 1.41 .37q.65 .37 1.04 1.09q.39 .72 .39 1.73l0 .2q0 1.01-.39 1.72q-.39 .72-1.03 1.09q-.65 .38-1.42 .38q-.59 0-.98-.14q-.4-.14-.65-.37q-.24-.22-.38-.45l-.22 0l0 3.3zm3.26-3.6q.79 0 1.3-.51q.51-.51 .51-1.46l0-.13q0-.95-.52-1.46q-.51-.5-1.29-.5q-.79 0-1.31 .5q-.52 .51-.52 1.46l0 .13q0 .95 .52 1.46q.52 .51 1.31 .51zm7.52 1.26q-.93 0-1.64-.4q-.71-.4-1.11-1.12q-.4-.73-.4-1.7l0-.15q0-.98 .39-1.7q.39-.72 1.1-1.11q.71-.4 1.63-.4q.9 0 1.58 .4q.68 .39 1.06 1.11q.38 .72 .38 1.68l0 .51l-4.68 0q.03 .73 .52 1.18q.49 .44 1.21 .44q.71 0 1.05-.31q.34-.31 .51-.7l1.2 .62q-.18 .34-.51 .72q-.33 .38-.89 .66q-.55 .27-1.4 .27zm-1.67-3.97l3.19 0q-.06-.62-.48-.99q-.42-.36-1.09-.36q-.69 0-1.11 .36q-.41 .37-.51 .99zm6.02 3.79l0-6.22l1.42 0l0 .87l.21 0q.17-.36 .6-.67q.42-.32 1.29-.32q.72 0 1.28 .33q.55 .33 .86 .91q.31 .58 .31 1.37l0 3.73l-1.45 0l0-3.62q0-.75-.37-1.12q-.37-.38-1.05-.38q-.77 0-1.21 .51q-.45 .52-.45 1.46l0 3.15zm13.28 .18q-1.21 0-1.99-.53q-.79-.53-.95-1.55l1.34-.34q.08 .48 .31 .75q.23 .28 .56 .39q.34 .12 .73 .12q.59 0 .88-.22q.3-.21 .3-.54q0-.34-.28-.5q-.29-.17-.87-.28l-.39-.06q-.64-.13-1.17-.35q-.53-.22-.85-.6q-.32-.39-.32-.98q0-.91 .67-1.4q.68-.49 1.77-.49q1.05 0 1.73 .47q.68 .46 .88 1.24l-1.33 .41q-.1-.53-.44-.75q-.34-.22-.84-.22q-.5 0-.77 .17q-.27 .18-.27 .51q0 .32 .28 .49q.27 .16 .74 .24l.39 .07q.69 .13 1.25 .33q.56 .2 .89 .58q.33 .38 .33 1.02q0 .97-.7 1.49q-.7 .53-1.88 .53zm6.86 0q-.93 0-1.67-.39q-.74-.38-1.16-1.09q-.42-.72-.42-1.71l0-.2q0-1 .42-1.72q.42-.71 1.16-1.09q.74-.38 1.67-.38q.93 0 1.66 .38q.73 .38 1.16 1.09q.42 .72 .42 1.72l0 .2q0 .99-.42 1.71q-.43 .71-1.16 1.09q-.73 .39-1.66 .39zm0-1.29q.79 0 1.3-.51q.5-.51 .5-1.43l0-.13q0-.91-.5-1.43q-.51-.51-1.3-.51q-.79 0-1.3 .51q-.5 .52-.5 1.43l0 .13q0 .92 .5 1.43q.51 .51 1.3 .51zm7.04 1.21q-.72 0-1.28-.32q-.55-.32-.85-.91q-.31-.58-.31-1.36l0-3.73l1.44 0l0 3.61q0 .76 .37 1.12q.37 .37 1.05 .37q.77 0 1.22-.51q.45-.5 .45-1.44l0-3.15l1.43 0l0 6.22l-1.41 0l0-.87l-.21 0q-.17 .34-.6 .66q-.44 .31-1.3 .31zm5.24-.1l0-6.22l1.42 0l0 .71l.22 0q.14-.39 .46-.56q.33-.18 .78-.18l.76 0l0 1.29l-.78 0q-.63 0-1.02 .33q-.39 .33-.39 1.03l0 3.6zm7.71 .18q-.9 0-1.63-.38q-.74-.38-1.16-1.1q-.42-.72-.42-1.72l0-.18q0-1.01 .42-1.73q.42-.71 1.16-1.09q.73-.38 1.63-.38q.9 0 1.53 .31q.64 .32 1.03 .87q.39 .55 .51 1.23l-1.4 .29q-.05-.39-.24-.72q-.19-.32-.54-.51q-.34-.19-.85-.19q-.52 0-.93 .22q-.4 .23-.64 .67q-.23 .44-.23 1.05l0 .13q0 .62 .23 1.05q.24 .44 .64 .66q.41 .23 .93 .23q.77 0 1.17-.4q.39-.39 .49-1.02l1.4 .33q-.15 .65-.54 1.19q-.39 .54-1.03 .87q-.63 .32-1.53 .32zm7.24 0q-.94 0-1.65-.4q-.71-.4-1.11-1.12q-.39-.73-.39-1.7l0-.15q0-.98 .39-1.7q.39-.72 1.09-1.11q.71-.4 1.63-.4q.9 0 1.59 .4q.68 .39 1.05 1.11q.38 .72 .38 1.68l0 .51l-4.67 0q.02 .73 .51 1.18q.49 .44 1.21 .44q.71 0 1.05-.31q.34-.31 .52-.7l1.19 .62q-.17 .34-.51 .72q-.33 .38-.89 .66q-.55 .27-1.39 .27zm-1.68-3.97l3.19 0q-.05-.62-.48-.99q-.42-.36-1.09-.36q-.69 0-1.1 .36q-.42 .37-.52 .99z" fill="#0c1a33"/><path d="M112.66 26.5l8-8M114.66 18.5h6v6" fill="none" stroke="#087990" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
